@@ -17,3 +17,5 @@ For our Artificial Intelligence & Machine Learning course's final project, our t
 #### [Polynomial](https://github.com/jonnyappleseed04/jonnyappleseed04/blob/main/Courses/Machine%20Learning%20%26%20Artificial%20Intelligence/Polynomial.README.md)
 This assignment introduces you to some of the Python packages we’re using (numpy, matplotlib, scikit-learn) and explores the interaction between dataset size and model complexity.
 ### Course: Databases
+#### [Extract, Transform, Load](https://github.com/jonnyappleseed04/tree)
+Write a program that reads the raw data from  [City of Portland Tree Inventory dataset](https://gis-pdx.opendata.arcgis.com/datasets/c2b02440053f459db71e1109b9947e51_1415/explore), generate any synthetic data, extract and if necessary transform the data relevant to your database design, break the data into the necessary tables including any needed junction tables, and output this data into distinct CSV files (one per table) or one or more SQL scripts.
