@@ -10,10 +10,10 @@ Psychology graduate with minors in Neuroscience and Computer Science. Interested
 ### Personal
 
 ### Course: Artificial Intelligence & Mahchine Learning
-#### [Neural Network]()
+#### [Neural Network](https://github.com/jonnyappleseed04/jonnyappleseed04/blob/main/Courses/Machine%20Learning%20%26%20Artificial%20Intelligence/Neural%20Network.README.md)
 This assignment asks your team to build a working neural network from scratch.
-#### [LiDAR]()
+#### [LiDAR](https://github.com/jonnyappleseed04/jonnyappleseed04/blob/main/Courses/Machine%20Learning%20%26%20Artificial%20Intelligence/LiDAR.README.md)
 For our Artificial Intelligence & Machine Learning course's final project, our team built a neural network to identify buildings as part of an environmental study.
-#### [Polynomial]()
+#### [Polynomial](https://github.com/jonnyappleseed04/jonnyappleseed04/blob/main/Courses/Machine%20Learning%20%26%20Artificial%20Intelligence/Polynomial.README.md)
 This assignment introduces you to some of the Python packages we’re using (numpy, matplotlib, scikit-learn) and explores the interaction between dataset size and model complexity.
 ### Course: Databases
