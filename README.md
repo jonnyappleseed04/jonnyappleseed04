@@ -8,7 +8,10 @@ Psychology graduate with minors in Neuroscience and Computer Science. Interested
 
 ## Projects
 ### Personal
+#### [Continuous Attractor Model] (https://github.com/jonnyappleseed04/continuous_attractor_model/blob/main/README.md)
+A computational neuroscience project exploring how recurrent neural networks encode and maintain continuous representations through collective neural dynamics.
 
+This project implements a one-dimensional continuous attractor neural network, specifically a ring attractor, to investigate how a population of neurons can maintain a representation of angular direction after external sensory input is removed.
 ### Course: Artificial Intelligence & Mahchine Learning
 #### [Neural Network](https://github.com/jonnyappleseed04/jonnyappleseed04/blob/main/Courses/Machine%20Learning%20%26%20Artificial%20Intelligence/Neural%20Network.README.md)
 This assignment asks your team to build a working neural network from scratch.
