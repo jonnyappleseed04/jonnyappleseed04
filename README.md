@@ -1,16 +1,19 @@
-## Hi there 👋
 
 <!--
 **jonnyappleseed04/jonnyappleseed04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
 -->
+
+## About me
+Psychology graduate with minors in Neuroscience and Computer Science. Interested in computational models of cognition, learning, and complex systems.
+
+## Projects
+### Personal
+
+### Course: Artificial Intelligence & Mahchine Learning
+#### [Neural Network]()
+This assignment asks your team to build a working neural network from scratch.
+#### [LiDAR]()
+For our Artificial Intelligence & Machine Learning course's final project, our team built a neural network to identify buildings as part of an environmental study.
+#### [Polynomial]()
+This assignment introduces you to some of the Python packages we’re using (numpy, matplotlib, scikit-learn) and explores the interaction between dataset size and model complexity.
+### Course: Databases
