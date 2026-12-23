@@ -3,7 +3,7 @@
 **jonnyappleseed04/jonnyappleseed04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 -->
 
-## About me
+## About Me
 Psychology graduate with minors in Neuroscience and Computer Science. Interested in computational models of cognition, learning, and complex systems.
 
 ## Projects
